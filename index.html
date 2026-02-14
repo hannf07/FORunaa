@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surat Cinta Buat UNAA ❤️</title>
+    <style>
+        :root {
+            --color-env: #ffadad;
+            --color-env2: #ff85a1;
+            --color-letter: #ffffff;
+            --pink-text: #d63384;
+        }
+
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #ffeef2 0%, #ffdde1 100%);
+            font-family: 'Poppins', sans-serif;
+            overflow: hidden;
+        }
+
+        .envelope-wrapper {
+            position: relative;
+            cursor: pointer;
+            transition: 0.5s;
+            z-index: 10;
+        }
+
+        .envelope {
+            position: relative;
+            width: 300px;
+            height: 200px;
+            background-color: var(--color-env);
+            border-bottom-left-radius: 10px;
+            border-bottom-right-radius: 10px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+
+        .envelope::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            z-index: 4;
+            border-top: 110px solid var(--color-env2);
+            border-left: 150px solid transparent;
+            border-right: 150px solid transparent;
+            transform-origin: top;
+            transition: all 0.5s ease;
+        }
+
+        .envelope::after {
+            content: "";
+            position: absolute;
+            z-index: 3;
+            width: 0;
+            height: 0;
+            border-top: 100px solid transparent;
+            border-left: 150px solid var(--color-env);
+            border-right: 150px solid var(--color-env);
+            border-bottom: 100px solid var(--color-env2);
+            bottom: 0;
+            border-radius: 10px;
+        }
+
+        .letter {
+            position: absolute;
+            bottom: 5px;
+            left: 15px;
+            width: 270px;
+            height: 180px;
+            background: var(--color-letter);
+            z-index: 2;
+            transition: all 0.7s ease;
+            padding: 25px 15px;
+            box-sizing: border-box;
+            border-radius: 5px;
+            text-align: center;
+            overflow-y: auto;
+        }
+
+        .letter::-webkit-scrollbar { width: 4px; }
+        .letter::-webkit-scrollbar-thumb { background: var(--pink-text); border-radius: 10px; }
+
+        .letter img {
+            width: 120px;
+            border-radius: 15px;
+            margin-bottom: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .letter h2 {
+            font-size: 16px;
+            color: var(--pink-text);
+            margin: 0 0 10px 0;
+            font-weight: 700;
+        }
+
+        .letter p {
+            font-size: 12px;
+            color: #444;
+            line-height: 1.6;
+            text-align: left;
+        }
+
+        /* State Terbuka */
+        .envelope-wrapper.open .envelope::before {
+            transform: rotateX(180deg);
+            z-index: 1;
+        }
+
+        .envelope-wrapper.open .letter {
+            transform: translateY(-160px);
+            height: 400px;
+            z-index: 5;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .hint {
+            position: absolute;
+            bottom: -60px;
+            width: 100%;
+            text-align: center;
+            color: var(--pink-text);
+            font-weight: bold;
+            font-size: 14px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .heart-bg {
+            position: absolute;
+            color: #ff4d6d;
+            z-index: 1;
+            pointer-events: none;
+            animation: flyUp linear forwards;
+        }
+
+        @keyframes flyUp {
+            0% { transform: translateY(110vh) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <audio id="loveSong" loop>
+        <source src="http://googleusercontent.com/file_content/1" type="audio/mpeg">
+    </audio>
+
+    <div class="envelope-wrapper" onclick="openEnvelope()">
+        <div class="envelope">
+            <div class="letter">
+                <img src="https://lh3.googleusercontent.com/d/1Xq1q1q1q1q1q1q1q1q1q1q1q1q1q1q1" alt="Nailong Una">
+                
+                <h2>Happy Valentine, Una! ❤️</h2>
+                <p>
+                    <b>Halloo Sayangku, Una Cantikk..</b><br><br>
+                    Ciee yang lagi buka surat.. Lewat website kecil ini, Aniip cuma mau bilang makasih banyak ya Una. Makasih udah hadir di hidup Aniip, makasih udah mau sabar sama Aniip, dan makasih udah jadi orang yang paling cantik sedunia buat Aniip. ❤️<br><br>
+                    Aniip tau Aniip ga sempurna, kadang nyebelin, tapi satu hal yang Una harus tau: <b>Aniip sayang banget sama Una.</b> Aniip ga mau sama yang lain, maunya cuma sama Una terus sampai kapanpun. <br><br>
+                    Dunia Aniip kerasa lebih berwarna sejak ada Una. Tiap senyum Una itu kaya mood booster buat Aniip. Jadi, jangan pernah pergi ya? Tetap jadi Una yang lucu, yang cantik, dan yang sayang sama Aniip. 🥺<br><br>
+                    Selamat hari kasih sayang, UNAA YANG PALING CANTIKK SEDUNIA! I Love You More Than Anything! ✨🌹<br><br>
+                    <b>- Peluk Jauh, Aniip -</b>
+                </p>
+            </div>
+        </div>
+        <div class="hint">Klik Untuk Kejutan Buat Una ✨</div>
+    </div>
+
+    <script>
+        function openEnvelope() {
+            const wrapper = document.querySelector('.envelope-wrapper');
+            const audio = document.getElementById('loveSong');
+            const hint = document.querySelector('.hint');
+
+            if (!wrapper.classList.contains('open')) {
+                wrapper.classList.add('open');
+                // Musik akan mulai berputar otomatis saat surat diklik
+                audio.play(); 
+                hint.style.display = 'none';
+                setInterval(createHeart, 300);
+            }
+        }
+
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.className = 'heart-bg';
+            heart.innerHTML = '❤️';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.fontSize = (Math.random() * 20 + 15) + 'px';
+            heart.style.animationDuration = (Math.random() * 2 + 3) + 's';
+            document.body.appendChild(heart);
+            setTimeout(() => heart.remove(), 5000);
+        }
+    </script>
+</body>
+</html>
